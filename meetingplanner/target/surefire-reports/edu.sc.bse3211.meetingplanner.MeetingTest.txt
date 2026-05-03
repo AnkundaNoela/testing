@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: edu.sc.bse3211.meetingplanner.MeetingTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.004 s <<< FAILURE! - in edu.sc.bse3211.meetingplanner.MeetingTest
+testBug_toStringCrashesWithNullRoomAndAttendees(edu.sc.bse3211.meetingplanner.MeetingTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: BUG: Meeting.toString() crashed with NPE because room and attendees are null. Fix: add null checks in toString() or initialize attendees list and room in all constructors.
+	at edu.sc.bse3211.meetingplanner.MeetingTest.testBug_toStringCrashesWithNullRoomAndAttendees(MeetingTest.java:83)
+
+testBug_addAttendeeWithNullListCrashes(edu.sc.bse3211.meetingplanner.MeetingTest)  Time elapsed: 0.001 s  <<< FAILURE!
+java.lang.AssertionError: BUG: addAttendee() crashed with NPE because attendees list is never initialized in Meeting(m,d,s,e) constructor. Fix: initialize attendees = new ArrayList<>() in all constructors.
+	at edu.sc.bse3211.meetingplanner.MeetingTest.testBug_addAttendeeWithNullListCrashes(MeetingTest.java:99)
+

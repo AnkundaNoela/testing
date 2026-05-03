@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.157" tests="39" errors="0" skipped="0" failures="11">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\HP\Downloads\meetingplanner\meetingplanner\target\test-classes;C:\Users\HP\Downloads\meetingplanner\meetingplanner\target\classes;C:\Users\HP\.m2\repository\junit\junit\4.11\junit-4.11.jar;C:\Users\HP\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Africa/Nairobi"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\HP\AppData\Local\Temp\surefire15826638817186136759\surefirebooter15407732918324207096.jar C:\Users\HP\AppData\Local\Temp\surefire15826638817186136759 2026-05-03T04-20-22_271-jvmRun1 surefire18423965876109373471tmp surefire_011501188774655640644tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\HP\Downloads\meetingplanner\meetingplanner\target\test-classes;C:\Users\HP\Downloads\meetingplanner\meetingplanner\target\classes;C:\Users\HP\.m2\repository\junit\junit\4.11\junit-4.11.jar;C:\Users\HP\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\HP"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-01-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\HP\Downloads\meetingplanner\meetingplanner"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\HP\AppData\Local\Temp\surefire15826638817186136759\surefirebooter15407732918324207096.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.2+13-LTS-58"/>
+    <property name="user.name" value="HP"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\HP\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\HP\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.2"/>
+    <property name="user.dir" value="C:\Users\HP\Downloads\meetingplanner\meetingplanner"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\HP\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\HP\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\HP\AppData\Local\Programs\Microsoft VS Code;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-21\bin;C:\Program Files\Git\cmd;C:\wamp64;C:\ProgramData\ComposerSetup\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Users\HP\OneDrive\Desktop\apache-maven-3.9.8\bin;C:\php-8.3.8;C:\Users\HP\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python 3.13;C:\Program Files\Docker\Docker\resources\bin;C:\Users\HP\Downloads\flutter_windows_3.35.6-stable\flutter\bin;C:\Users\HP\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\HP\AppData\Local\Android\Sdk\platform-tools;c:\Users\HP\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\HP\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\HP\AppData\Local\Programs\Microsoft VS Code;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-21\bin;C:\Program Files\Git\cmd;C:\wamp64;C:\ProgramData\ComposerSetup\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Users\HP\OneDrive\Desktop\apache-maven-3.9.8\bin;C:\php-8.3.8;C:\Users\HP\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python 3.13;C:\Program Files\Docker\Docker\resources\bin;C:\Users\HP\Downloads\flutter_windows_3.35.6-stable\flutter\bin;C:\Users\HP\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\HP\AppData\Local\Android\Sdk\platform-tools;C:\Users\HP\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\HP\AppData\Local\Programs\Python\Python313\;C:\Users\HP\AppData\Local\Microsoft\WindowsApps;C:\Users\HP\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\HP\AppData\Local\GitHubDesktop\bin;C:\Users\HP\AppData\Roaming\Composer\vendor\bin;C:\Users\HP\AppData\Roaming\npm;;C:\wamp64\bin\mysql\mysql8.3.0\bin;C:\Users\HP\AppData\Roaming\Python\Python313\Scripts;c:\Users\HP\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.2+13-LTS-58"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testBug5_removeMeetingInvalidMonthShouldNotCrash" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.015">
+    <failure message="BUG 5: removeMeeting crashed with IndexOutOfBoundsException. Fix: add date validation to removeMeeting()." type="java.lang.AssertionError">java.lang.AssertionError: BUG 5: removeMeeting crashed with IndexOutOfBoundsException. Fix: add date validation to removeMeeting().
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug5_removeMeetingInvalidMonthShouldNotCrash(CalendarTest.java:271)
+</failure>
+  </testcase>
+  <testcase name="testAddMeeting_dayThirtyTwoRejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testPrintAgenda_day" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.013"/>
+  <testcase name="testBug_feb29ShouldBeRejected_notLeapYear" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0">
+    <failure message="BUG: Feb 29 accepted but 2026 is not a leap year." type="java.lang.AssertionError">java.lang.AssertionError: BUG: Feb 29 accepted but 2026 is not a leap year.
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug_feb29ShouldBeRejected_notLeapYear(CalendarTest.java:410)
+</failure>
+  </testcase>
+  <testcase name="testBug_june31ShouldBeRejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0">
+    <failure message="BUG: June 31 was accepted. June only has 30 days." type="java.lang.AssertionError">java.lang.AssertionError: BUG: June 31 was accepted. June only has 30 days.
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug_june31ShouldBeRejected(CalendarTest.java:331)
+</failure>
+  </testcase>
+  <testcase name="testIsBusy_monthZeroRejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.005"/>
+  <testcase name="testMarch31ShouldBeAccepted" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testOctober31ShouldBeAccepted" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.002"/>
+  <testcase name="testAddMeeting_atEndOfDay" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testIsBusy_falseForDifferentTime" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testRemoveMeeting" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.002"/>
+  <testcase name="testAddMeeting_validMeeting" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testAddMeeting_validHoliday" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testJanuary31ShouldBeAccepted" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testIsBusy_trueAfterMeeting" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testBug_feb30ShouldBeRejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.003">
+    <failure message="BUG: Feb 30 accepted. February never has 30 days." type="java.lang.AssertionError">java.lang.AssertionError: BUG: Feb 30 accepted. February never has 30 days.
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug_feb30ShouldBeRejected(CalendarTest.java:422)
+</failure>
+  </testcase>
+  <testcase name="testClearSchedule" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testAddMeeting_atMidnight" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.003"/>
+  <testcase name="testBug1_decemberShouldBeAccepted" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testFeb28ShouldBeAccepted" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testAddMeeting_twoNonOverlapping" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.002"/>
+  <testcase name="testAddMeeting_negativeHourRejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testBug2_feb29ShouldBeRejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0">
+    <failure message="BUG 2: Feb 29 was accepted but it does not exist. Fix: remove the description skip check in addMeeting()." type="java.lang.AssertionError">java.lang.AssertionError: BUG 2: Feb 29 was accepted but it does not exist. Fix: remove the description skip check in addMeeting().
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug2_feb29ShouldBeRejected(CalendarTest.java:213)
+</failure>
+  </testcase>
+  <testcase name="testAddMeeting_hourOver23Rejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testBug4_getMeetingInvalidMonthShouldNotCrash" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.004">
+    <failure message="BUG 4: getMeeting crashed with IndexOutOfBoundsException. Fix: add date validation to getMeeting()." type="java.lang.AssertionError">java.lang.AssertionError: BUG 4: getMeeting crashed with IndexOutOfBoundsException. Fix: add date validation to getMeeting().
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug4_getMeetingInvalidMonthShouldNotCrash(CalendarTest.java:252)
+</failure>
+  </testcase>
+  <testcase name="testAddMeeting_overlapRejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.013"/>
+  <testcase name="testBug7_meetingToStringShouldNotCrash" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.009">
+    <failure message="BUG 7: Meeting.toString() crashed with NPE because room and attendees are null. Fix: add null checks in toString()." type="java.lang.AssertionError">java.lang.AssertionError: BUG 7: Meeting.toString() crashed with NPE because room and attendees are null. Fix: add null checks in toString().
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug7_meetingToStringShouldNotCrash(CalendarTest.java:310)
+</failure>
+  </testcase>
+  <testcase name="testSeptember30ShouldBeAccepted" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testAddMeeting_startAfterEndRejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testBug3_apr31ShouldBeRejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.001">
+    <failure message="BUG 3: April 31 was accepted but it does not exist. Fix: remove the description skip check in addMeeting()." type="java.lang.AssertionError">java.lang.AssertionError: BUG 3: April 31 was accepted but it does not exist. Fix: remove the description skip check in addMeeting().
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug3_apr31ShouldBeRejected(CalendarTest.java:232)
+</failure>
+  </testcase>
+  <testcase name="testJune30ShouldBeAccepted" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testIsBusy_falseWhenEmpty" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.003"/>
+  <testcase name="testAddMeeting_dayZeroRejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+  <testcase name="testBug_feb31ShouldBeRejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0">
+    <failure message="BUG: Feb 31 accepted. February never has 31 days." type="java.lang.AssertionError">java.lang.AssertionError: BUG: Feb 31 accepted. February never has 31 days.
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug_feb31ShouldBeRejected(CalendarTest.java:434)
+</failure>
+  </testcase>
+  <testcase name="testPrintAgenda_month" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.002"/>
+  <testcase name="testBug_september31ShouldBeRejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0">
+    <failure message="BUG: September 31 was accepted. September only has 30 days." type="java.lang.AssertionError">java.lang.AssertionError: BUG: September 31 was accepted. September only has 30 days.
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug_september31ShouldBeRejected(CalendarTest.java:343)
+</failure>
+  </testcase>
+  <testcase name="testBug6_sameHourMeetingShouldBeAccepted" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0">
+    <failure message="BUG 6: Same hour meeting (start=9, end=9) was rejected. Fix: change &gt;= mEnd to &gt; mEnd in checkTimes()." type="java.lang.AssertionError">java.lang.AssertionError: BUG 6: Same hour meeting (start=9, end=9) was rejected. Fix: change >= mEnd to > mEnd in checkTimes().
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug6_sameHourMeetingShouldBeAccepted(CalendarTest.java:291)
+</failure>
+  </testcase>
+  <testcase name="testAddMeeting_monthZeroRejected" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0.005"/>
+  <testcase name="testBug_december31ShouldBeAccepted" classname="edu.sc.bse3211.meetingplanner.CalendarTest" time="0"/>
+</testsuite>

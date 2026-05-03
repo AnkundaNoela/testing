@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="edu.sc.bse3211.meetingplanner.RoomTest" time="0.006" tests="15" errors="0" skipped="0" failures="2">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\HP\Downloads\meetingplanner\meetingplanner\target\test-classes;C:\Users\HP\Downloads\meetingplanner\meetingplanner\target\classes;C:\Users\HP\.m2\repository\junit\junit\4.11\junit-4.11.jar;C:\Users\HP\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Africa/Nairobi"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\HP\AppData\Local\Temp\surefire15826638817186136759\surefirebooter15407732918324207096.jar C:\Users\HP\AppData\Local\Temp\surefire15826638817186136759 2026-05-03T04-20-22_271-jvmRun1 surefire18423965876109373471tmp surefire_011501188774655640644tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\HP\Downloads\meetingplanner\meetingplanner\target\test-classes;C:\Users\HP\Downloads\meetingplanner\meetingplanner\target\classes;C:\Users\HP\.m2\repository\junit\junit\4.11\junit-4.11.jar;C:\Users\HP\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\HP"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-01-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\HP\Downloads\meetingplanner\meetingplanner"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\HP\AppData\Local\Temp\surefire15826638817186136759\surefirebooter15407732918324207096.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.2+13-LTS-58"/>
+    <property name="user.name" value="HP"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\HP\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\HP\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.2"/>
+    <property name="user.dir" value="C:\Users\HP\Downloads\meetingplanner\meetingplanner"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\HP\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\HP\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\HP\AppData\Local\Programs\Microsoft VS Code;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-21\bin;C:\Program Files\Git\cmd;C:\wamp64;C:\ProgramData\ComposerSetup\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Users\HP\OneDrive\Desktop\apache-maven-3.9.8\bin;C:\php-8.3.8;C:\Users\HP\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python 3.13;C:\Program Files\Docker\Docker\resources\bin;C:\Users\HP\Downloads\flutter_windows_3.35.6-stable\flutter\bin;C:\Users\HP\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\HP\AppData\Local\Android\Sdk\platform-tools;c:\Users\HP\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\HP\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\HP\AppData\Local\Programs\Microsoft VS Code;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-21\bin;C:\Program Files\Git\cmd;C:\wamp64;C:\ProgramData\ComposerSetup\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Users\HP\OneDrive\Desktop\apache-maven-3.9.8\bin;C:\php-8.3.8;C:\Users\HP\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Python 3.13;C:\Program Files\Docker\Docker\resources\bin;C:\Users\HP\Downloads\flutter_windows_3.35.6-stable\flutter\bin;C:\Users\HP\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\HP\AppData\Local\Android\Sdk\platform-tools;C:\Users\HP\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\HP\AppData\Local\Programs\Python\Python313\;C:\Users\HP\AppData\Local\Microsoft\WindowsApps;C:\Users\HP\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\HP\AppData\Local\GitHubDesktop\bin;C:\Users\HP\AppData\Roaming\Composer\vendor\bin;C:\Users\HP\AppData\Roaming\npm;;C:\wamp64\bin\mysql\mysql8.3.0\bin;C:\Users\HP\AppData\Roaming\Python\Python313\Scripts;c:\Users\HP\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.2+13-LTS-58"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testPrintAgenda_day_notNull" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0"/>
+  <testcase name="testDefaultConstructor_emptyID" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0"/>
+  <testcase name="testAddMeeting_conflictRejected" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0"/>
+  <testcase name="testIsBusy_falseForDifferentTime" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0"/>
+  <testcase name="testRemoveMeeting" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0"/>
+  <testcase name="testAddMeeting_invalidMonthRejected" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0"/>
+  <testcase name="testBug_roomCannotBookDecember" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0"/>
+  <testcase name="testConflictExceptionMessage_containsRoomID" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0"/>
+  <testcase name="testGetMeeting_returnsCorrectMeeting" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0"/>
+  <testcase name="testAddMeeting_valid" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0"/>
+  <testcase name="testConstructor_setsID" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0"/>
+  <testcase name="testBug_removeMeetingInvalidMonthCrashes" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0">
+    <failure message="BUG: removeMeeting crashed with IndexOutOfBoundsException for invalid month. Fix: add date validation to removeMeeting()." type="java.lang.AssertionError">java.lang.AssertionError: BUG: removeMeeting crashed with IndexOutOfBoundsException for invalid month. Fix: add date validation to removeMeeting().
+	at edu.sc.bse3211.meetingplanner.RoomTest.testBug_removeMeetingInvalidMonthCrashes(RoomTest.java:165)
+</failure>
+  </testcase>
+  <testcase name="testPrintAgenda_month_notNull" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0"/>
+  <testcase name="testIsBusy_falseWhenEmpty" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0.002"/>
+  <testcase name="testBug_getMeetingInvalidMonthCrashes" classname="edu.sc.bse3211.meetingplanner.RoomTest" time="0.002">
+    <failure message="BUG: getMeeting crashed with IndexOutOfBoundsException for invalid month. Fix: add date validation to getMeeting()." type="java.lang.AssertionError">java.lang.AssertionError: BUG: getMeeting crashed with IndexOutOfBoundsException for invalid month. Fix: add date validation to getMeeting().
+	at edu.sc.bse3211.meetingplanner.RoomTest.testBug_getMeetingInvalidMonthCrashes(RoomTest.java:147)
+</failure>
+  </testcase>
+</testsuite>

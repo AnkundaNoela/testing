@@ -1,0 +1,48 @@
+-------------------------------------------------------------------------------
+Test set: edu.sc.bse3211.meetingplanner.CalendarTest
+-------------------------------------------------------------------------------
+Tests run: 39, Failures: 11, Errors: 0, Skipped: 0, Time elapsed: 0.157 s <<< FAILURE! - in edu.sc.bse3211.meetingplanner.CalendarTest
+testBug5_removeMeetingInvalidMonthShouldNotCrash(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.015 s  <<< FAILURE!
+java.lang.AssertionError: BUG 5: removeMeeting crashed with IndexOutOfBoundsException. Fix: add date validation to removeMeeting().
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug5_removeMeetingInvalidMonthShouldNotCrash(CalendarTest.java:271)
+
+testBug_feb29ShouldBeRejected_notLeapYear(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: BUG: Feb 29 accepted but 2026 is not a leap year.
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug_feb29ShouldBeRejected_notLeapYear(CalendarTest.java:410)
+
+testBug_june31ShouldBeRejected(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: BUG: June 31 was accepted. June only has 30 days.
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug_june31ShouldBeRejected(CalendarTest.java:331)
+
+testBug_feb30ShouldBeRejected(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.003 s  <<< FAILURE!
+java.lang.AssertionError: BUG: Feb 30 accepted. February never has 30 days.
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug_feb30ShouldBeRejected(CalendarTest.java:422)
+
+testBug2_feb29ShouldBeRejected(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: BUG 2: Feb 29 was accepted but it does not exist. Fix: remove the description skip check in addMeeting().
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug2_feb29ShouldBeRejected(CalendarTest.java:213)
+
+testBug4_getMeetingInvalidMonthShouldNotCrash(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.004 s  <<< FAILURE!
+java.lang.AssertionError: BUG 4: getMeeting crashed with IndexOutOfBoundsException. Fix: add date validation to getMeeting().
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug4_getMeetingInvalidMonthShouldNotCrash(CalendarTest.java:252)
+
+testBug7_meetingToStringShouldNotCrash(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.009 s  <<< FAILURE!
+java.lang.AssertionError: BUG 7: Meeting.toString() crashed with NPE because room and attendees are null. Fix: add null checks in toString().
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug7_meetingToStringShouldNotCrash(CalendarTest.java:310)
+
+testBug3_apr31ShouldBeRejected(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.001 s  <<< FAILURE!
+java.lang.AssertionError: BUG 3: April 31 was accepted but it does not exist. Fix: remove the description skip check in addMeeting().
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug3_apr31ShouldBeRejected(CalendarTest.java:232)
+
+testBug_feb31ShouldBeRejected(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: BUG: Feb 31 accepted. February never has 31 days.
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug_feb31ShouldBeRejected(CalendarTest.java:434)
+
+testBug_september31ShouldBeRejected(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: BUG: September 31 was accepted. September only has 30 days.
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug_september31ShouldBeRejected(CalendarTest.java:343)
+
+testBug6_sameHourMeetingShouldBeAccepted(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: BUG 6: Same hour meeting (start=9, end=9) was rejected. Fix: change >= mEnd to > mEnd in checkTimes().
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testBug6_sameHourMeetingShouldBeAccepted(CalendarTest.java:291)
+

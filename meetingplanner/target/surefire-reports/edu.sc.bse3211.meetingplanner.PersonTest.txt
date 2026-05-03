@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: edu.sc.bse3211.meetingplanner.PersonTest
+-------------------------------------------------------------------------------
+Tests run: 15, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.01 s <<< FAILURE! - in edu.sc.bse3211.meetingplanner.PersonTest
+testBug_removeMeetingInvalidMonthCrashes(edu.sc.bse3211.meetingplanner.PersonTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: BUG: removeMeeting crashed with IndexOutOfBoundsException. Fix: add date validation to removeMeeting().
+	at edu.sc.bse3211.meetingplanner.PersonTest.testBug_removeMeetingInvalidMonthCrashes(PersonTest.java:164)
+
+testBug_getMeetingInvalidMonthCrashes(edu.sc.bse3211.meetingplanner.PersonTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: BUG: getMeeting crashed with IndexOutOfBoundsException. Fix: add date validation to getMeeting().
+	at edu.sc.bse3211.meetingplanner.PersonTest.testBug_getMeetingInvalidMonthCrashes(PersonTest.java:146)
+
